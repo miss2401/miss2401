@@ -1,51 +1,44 @@
-# Welcome to my Github 🥳
-# 💫 About Me:
-<br>I'm currently a sophomore of Hanoi Unieversity of Science and Technology (HUST).
-<br>My major is Management Information System.
-<br>Currently learning about data engineering and development operations.<br>It changes all the time.
+# Hi there 👋, I'm Duc Chung
 
-## 🚀 About Me
+### Aspiring Data Analyst & Data Scientist | Management Information Systems @ HUST
 
-<table style="border: none; border-collapse: collapse;">
-  <tr>
-    <td width="70%" style="border: none; vertical-align: top;">
-      <h3>Development Operations | Data Engineer | AI Engineer | Business Analyst</h3>
-      <ul>
-        <li><b>CPA:</b> 3.48/4.0</li>
-        <li><b>Primary OS:</b>Arch, btw</li>
-        <li><b>Current Goal:</b> Anticipate upcoming trends and shifts.</li>
-      </ul>
-      <blockquote>
-        <i>I believe that continuous learning is the only way to stay ahead in the tech landscape.</i>
-      </blockquote>
-    </td>
-  </tr>
-</table>
+I enjoy turning raw data into clear analytical insights, statistical models, and reproducible workflows. With a background in **Management Information Systems** at **Hanoi University of Science and Technology (HUST)**, I bridge business problem-solving with quantitative analysis and data-driven decision-making.
 
-## Tech Stack 
-### Languages & Frameworks
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<br/>
-<img alt="Pandas" src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white">
-<img alt="Numpy" src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white">
-<img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black">
-<br/>
+- 🎓 **Education:** Undergraduate in Management Information Systems, HUST (`CPA: 3.48/4.0`)
+- 🔍 **Focus Areas:** Exploratory Data Analysis (EDA), Statistical Modeling, Data Visualization, Applied Machine Learning
+- 💻 **Environment:** Arch Linux, Git/GitHub, Docker
+- 🌱 **Currently Exploring:** Scalable data pipelines, statistical inference, and end-to-end ML workflows
+
+> *"Good data work starts with asking the right business question, validating assumptions rigorously, and communicating findings clearly."*
+
+---
+
+## 🛠️ Tech Stack
+
+### Data Analysis, Modeling & Programming
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
-
-### Tools & Platforms
-<p align="center">
-<img alt="Git" src="https://img.shields.io/badge/Git-f05134?style=for-the-badge&logo=git&logoColor=f05134&labelColor=282828">
-<img alt="Github" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-<img alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-<br/>
-<img alt="VSCode" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-<img alt="Colab" src="https://img.shields.io/badge/Colab-fb9c04?style=for-the-badge&&logo=google-colab&logoColor=fb9c04&labelColor=282828">
-<img alt="Kaggle"  src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" />
+### Notebooks, Platforms & Workflow Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 </p>
-<br />
 
+---
+
+## 📌 What You'll Find Here
+- **Exploratory Data Analysis & Statistics:** Data cleaning, hypothesis testing, correlation/regression studies, and visual storytelling.
+- **Modeling & Experimentation:** Structured experiments, feature engineering, and model evaluation on Kaggle and Colab.
+- **Reproducible Code & Tooling:** Clean scripts, version-controlled workflows, and containerized environments.
