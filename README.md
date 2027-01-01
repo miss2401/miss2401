@@ -4,7 +4,7 @@
 
 I enjoy turning raw data into clear analytical insights, statistical models, and reproducible workflows. With a background in **Management Information Systems** at **Hanoi University of Science and Technology (HUST)**, I bridge business problem-solving with quantitative analysis and data-driven decision-making.
 
-- 🎓 **Education:** Undergraduate in Management Information Systems, HUST (`CPA: 3.48/4.0`)
+- 🎓 **Education:** Undergraduate in Management Information Systems, HUST (`CPA: 3.52/4.0`)
 - 🔍 **Focus Areas:** Exploratory Data Analysis (EDA), Statistical Modeling, Data Visualization, Applied Machine Learning
 - 💻 **Environment:** Arch Linux, Git/GitHub, Docker
 - 🌱 **Currently Exploring:** Scalable data pipelines, statistical inference, and end-to-end ML workflows
